@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: #171717;
+  color: rgb(0, 0, 0);
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.lines {
+  position: absolute;
+  height: 100%;
+
+  width: 100vw;
+  border: 1px rgb(223, 215, 215) solid;
+
+  .line {
+    position: absolute;
+    width: 20px;
+    height: 100%;
+    
+    left: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+
+    &::after {
+      content: '';
+      position: absolute;
+      height: 15vh;
+      width: 100%;
+      top: -50%;
+      background: linear-gradient(
+        to bottom, 
+        rgba(255, 255, 255, 0) 0%,
+        #ffffff 75%,
+        #ffffff 100%
+      );
+      animation: drop 7s 0s infinite;
+      animation-fill-mode: forwards;
+      animation-timing-function: cubic-bezier(0.4, 0.26, 0, 0.97);
+    }
+
+    &:nth-child(1) {
+      margin-left: -35%;
+
+      &::after {
+        animation-delay: 2s;
+      }
+    }
+
+    &:nth-child(3) {
+      margin-left: 25%;
+
+      &::after {
+        animation-delay: 2.5s;
+      }
+    }
+    &:nth-child(4) {
+      margin-left: 45%;
+
+      &::after {
+        animation-delay: 2.5s;
+      }
+    }
+  }
+}
+
+@keyframes drop {
+  0% {
+    top: -50%;
+  }
+  100% {
+    top: 110%;
+  }
+}
+.container{
+
+    width: 400px;
+    height: 400px;
+    background-color: rgb(114, 101, 101);
+    z-index: 2;
+    border-radius: 20px;
+
+}
+
+</style>
+
+<body>
+    <div class="lines">
+        <div class="line">a</div>
+        <div class="line">b</div>
+        <div class="line"></div>
+        <div class="line"></div>
+        
+    </div>
+
+    <div class="container">
+       
+    </div>
+</body>
+
+</html>

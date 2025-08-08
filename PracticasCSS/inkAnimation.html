@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+body{
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+}
+.banner .content .title {
+    font-family: 'Hallowed Grounds';
+    font-size: 9em;
+}
+.banner::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url(Images/1354472.png);
+    background-size:cover;
+    background-position: center;
+    z-index: -1;
+ 
+   mask-image: url(Images/ink_lv2.gif);
+   mask-size: cover;
+   mask-position: center;
+
+}
+
+</style>
+<body>
+    
+    <div class="banner">
+        <div class="content">
+          <div class="title">IvanchoDev</div>
+          <p>Subscribe to see more</p>
+        </div>
+      </div>
+</body>
+</html>

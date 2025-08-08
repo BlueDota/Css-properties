@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-content: center;
+      gap: 2rem;
+      background-color: #23272e;
+    }
+    header {
+      width: 100%;
+      height: 100px;
+      border: 2px solid rgb(63, 57, 57);
+      background-color: #34383e;
+      text-align: center;
+      font-weight: 600;
+      font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+      font-size: 2rem;
+    }
+    .slider {
+
+
+      border-radius: 15px;
+      width: 500px;
+      height: 600px;
+      position: relative;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      border-radius: 15px;
+      box-shadow: 25px 5px 15px rgb(131, 124, 124);
+      border: 1px white solid;
+    }
+
+    .slider img:not(img:first-child) {
+      display: none;
+    }
+
+    #prev {
+
+        flex: 1;
+      background-color: #34383e;
+      border-radius: 25px;
+      left: 0;
+      padding: 0.2rem;
+      font-size: 2rem;
+      font-weight: 600;
+      border: 1px white solid;
+    }
+    #next {
+        font-size: 2rem;
+      flex: 1;
+      right: 0;
+      background-color: #34383e;
+      border-radius: 25px;
+      font-weight: 600;
+      border: 1px white solid;
+    }
+    #prev:hover,
+    #next:hover {
+      background-color: #3e4552;
+      cursor: pointer;
+      color: white;
+    }
+    .arrow {
+      border: 10px solid rgb(92, 18, 18);
+    }
+    .buttonsContainer{
+
+       
+        width: 500px;
+        margin-bottom: 1rem;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+  </style>
+  <body>
+    <header>
+      <h1>IVANCHO DEV</h1>
+    </header>
+
+    <div class="slider">
+      <img src="Dabi/06789bc73f13026bf9fb74c406753ef5.jpg" alt="" />
+      <img src="Dabi/23afdc775f8ae51b0dd0f0bc6c6b5ea1.jpg" alt="" />
+      <img src="Dabi/5b37c279f12da848eb8e05373f2b9354.jpg" alt="" />
+      <img src="Dabi/e5d71a690cfbc6510e9d366d022b330f.jpg" alt="" />
+      <img src="Dabi/b319c23f0ab45ebd5419ba7e626d709f.jpg" alt="" />
+      <img src="Dabi/a3dfa85716df5007c2d30cc70c5f70f6.jpg" alt="" />
+      <img src="Dabi/wallpaperflare.com_wallpaper (4).jpg" alt="">
+      
+    </div>
+    <div class="buttonsContainer">
+        <button id="prev"><</button>
+        <button id="next">></button>
+    </div>
+
+  </body>
+  <script>
+    let slider = document.querySelector(".slider");
+    let btnNext = document.getElementById("next");
+    let btnPrev = document.getElementById("prev");
+
+    btnNext.onclick = () => {
+      slider.append(slider.querySelector("img:first-child"));
+    };
+    document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") {
+        btnNext.click(); // Simula el click en el botón
+    }
+});
+    btnPrev.onclick = () => {
+      slider.prepend(slider.querySelector("img:last-child"));
+    };
+
+    document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") {
+        btnPrev.click(); // Simula el click en el botón
+    }
+});
+  </script>
+</html>

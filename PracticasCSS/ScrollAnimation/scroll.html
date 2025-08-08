@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+    html, body {
+  height: 100%;
+  width: 100%;
+}
+
+    body {
+
+        background-color: #0d1717;
+
+    }
+
+    .mainContainer {
+
+      /*  width: 100%;
+        height: 100%;*/
+        display: grid;
+        grid-template-rows: 200px 1fr 200px;
+        grid-template-columns: 200px 1fr 200px;
+        place-items: center;
+    }
+
+    header {
+        background-color: rgb(129, 141, 151);
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+
+    img {
+        width: 650px;
+        margin-top: 1rem;
+        height: 400px;
+        border-radius: 20px;
+        view-timeline: --image;
+        view-timeline-axis: block;
+
+        animation-timeline: --image;
+        animation-name: show;
+
+
+
+        animation-range: entry 25% cover 50%;
+        animation-fill-mode: both;
+    }
+
+    p {
+
+    }
+
+    p {
+
+        
+        margin-top: 40px;
+
+        width: 750px;
+        height: auto;
+
+        padding: 1rem;
+        border-radius: 20px;
+        font-size: 1.5rem;
+        position: relative;
+        background-color: #0D1717;
+    
+    }
+
+    p::after, p::before {
+
+        content: '';
+        position: absolute;
+        border-radius: 20px;
+        z-index: -1;
+        width: 100%;
+        height: 100%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 10px;
+        animation: fondo 3.5s linear infinite;
+        background-image:
+            conic-gradient(from var(--angle),
+                rgb(148, 26, 26),
+                rgb(19, 17, 17),
+                darkred);
+                z-index: -1;
+        padding: 10px;
+        box-sizing: unset;
+    }
+    p::after{
+
+      
+        filter: blur(80px);
+    
+    }
+
+    @property --angle {
+
+        syntax: "<angle>";
+        inherits: true;
+        initial-value: 0deg;
+    }
+    @keyframes fondo{
+        
+  
+        to {
+
+            --angle: 360deg;
+        }
+    
+    }
+
+    @keyframes show {
+        from {
+            opacity: 0;
+            scale: 25%;
+        }
+
+        to {
+            opacity: 1;
+            scale: 100%;
+        }
+    }
+
+    @keyframes showtxt {
+        from {
+            opacity: 0;
+            scale: 25%;
+        }
+
+        to {
+            opacity: 1;
+            scale: 100%;
+        }
+    }
+
+    h1,
+    p {
+        color: white;
+    }
+
+    h1 {
+
+        font-size: 4rem;
+        font-weight: 900;
+        font-family: "Moderat", sans-serif;
+        background: url("https://img.freepik.com/vector-gratis/fondo-marco-llamas-realistas_23-2148356903.jpg?size=626&ext=jpg&ga=GA1.1.1826414947.1728864000&semt=ais_hybrid-rr-similar");
+        filter: drop-shadow(1rem 1rem 0.75rem black);
+        background-size: auto 200%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: carmen 8s linear infinite;
+
+    }
+
+    @keyframes carmen {
+        0% {
+            background-position: center 0;
+        }
+
+        100% {
+            background-position: center 200%;
+        }
+    }
+
+    .nav,
+    .section,
+    .lateral {
+
+        border: 1px white dashed;
+
+    }
+
+    .lateral {
+        background-color: rgb(39, 39, 33);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+
+    }
+
+    .section {
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        width: 100%;
+        height: 100%;
+
+
+    }
+
+    .nav {
+        background-color: rgb(41, 37, 37);
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    header,
+    footer {
+
+        grid-column-start: span 3;
+    }
+
+    .caja {
+
+        width: 150px;
+
+        height: 1.5rem;
+        background-color: red;
+        margin-top: 1rem;
+    }
+    p{
+        text-shadow: 0px 0px 10px cyan,
+            0px 0px 20px cyan,
+            0px 0px 40px cyan,
+            0px 0px 80px cyan;
+
+            font-weight: 600;
+    }
+</style>
+
+<body>
+    <div class="mainContainer">
+        <header>
+            <h1>Los dragones mas perrones :v</h1>
+        </header>
+
+        <div class="nav">
+            <div class="caja">a</div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+        </div>
+        <div class="section">
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur molestiae fuga natus repellendus!
+                Quam laudantium, aliquid quisquam a omnis blanditiis. Quo quae obcaecati voluptas totam mollitia, illum
+                consequuntur libero labore!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Est facilis tempora cumque ad at eveniet.
+                Maxime aliquam esse dolor cupiditate. Harum ipsam quam ut porro natus, quasi maxime consectetur numquam.
+            </p>
+            <img src="/Images/dragon_1.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+
+            <img src="/Images/dragon_2.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_3.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images//dragon_4.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_10.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_5.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_6.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_7.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_8.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vero assumenda rem quas ipsam
+                distinctio,
+                corrupti saepe praesentium veniam similique velit minima maiores blanditiis ipsum quia iste repellat
+                sunt
+                sit.</p>
+            <img src="/Images/dragon_9.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni voluptatum impedit quod quas itaque
+                voluptatem
+                ut eos exercitationem accusantium magnam atque vel repudiandae quaerat, debitis asperiores corporis
+                culpa
+                fuga assumenda.</p>
+        </div>
+        <div class="lateral">
+            <div class="caja">a</div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+            <div class="caja"></div>
+        </div>
+        <footer>
+            soy el final :v
+        </footer>
+    </div>
+</body>
+
+</html>

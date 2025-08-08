@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        
+    }
+    html{
+        font-size: 10px;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100dvh;
+    }
+    .container{
+        background-color: red;
+        width: 50%;
+        height: 100px;
+        overflow: hidden;
+        interpolate-size:allow-keyboards;/*todavia no funciona */
+        transition: height 1s ease;
+        border-radius: 20px;
+        padding: 15px;
+    }
+    .container:hover{
+        height: auto; /*todavia no funciona es necesario colocar el height final para ver la animacion */
+        text-justify: kashida;
+    }
+    p{
+        font-size: 2rem;
+    }
+</style>
+<body>
+    <section class="container">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque, corporis ducimus! Sapiente temporibus laudantium velit vitae veniam eligendi quod a quidem et facilis, excepturi voluptates, tempora eum quo cum corrupti corporis atque nesciunt quisquam quibusdam officia voluptas error. Libero quo corrupti ut numquam voluptas vel tempore aut sit saepe. Ipsa aspernatur omnis ullam itaque perspiciatis amet, optio ab earum libero suscipit odit dicta cupiditate tempora ex incidunt repellendus nihil quae velit, quas consequuntur. Voluptas porro voluptatum soluta, ex similique fugiat suscipit deserunt quia dignissimos voluptatibus atque consequuntur omnis repudiandae ab, vel quam. Delectus quia molestias aliquam impedit alias, praesentium explicabo!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla qui sapiente facilis ratione molestiae perspiciatis dignissimos non, aspernatur explicabo, quasi similique iure accusantium saepe excepturi vel. Aspernatur facere ex maxime praesentium neque, magni et ipsa esse molestiae voluptatibus delectus non facilis. Repellat minima nisi hic sed, aperiam praesentium maxime facere!</p>
+    </section>
+</body>
+</html>
